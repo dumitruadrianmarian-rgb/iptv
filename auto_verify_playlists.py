@@ -138,7 +138,7 @@ def git_commit_and_push(now_str: str) -> None:
     if not status:
         print("No changes to commit.")
         return
-    subprocess.run(["git", "-C", str(REPO_DIR), "add", "romania.m3u", "international.m3u", "stream_health.json", "health_report.md"], check=True)
+    subprocess.run(["git", "-C", str(REPO_DIR), "add", "romania.m3u", "international.m3u", "epg.xml.gz", "stream_health.json", "health_report.md"], check=True)
     subprocess.run(["git", "-C", str(REPO_DIR), "commit", "-m", f"Auto-verify IPTV playlists ({now_str})"], check=True)
     subprocess.run(["git", "-C", str(REPO_DIR), "push", "origin", "main"], check=True)
 
