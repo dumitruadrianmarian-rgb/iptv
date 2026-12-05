@@ -4,8 +4,7 @@ https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVR.2.HD.ro" tvg-chno="2" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/tvr_2.png?v=2" group-title="Generale",TVR 2
 https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PRO.TV.HD.ro" tvg-chno="3" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/pro_tv_hd.png?v=2" group-title="Generale",PRO TV HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (HbbTV/1.2.1;)
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv/live_fullhd?offsetSeconds=0
+http://91.235.165.117:8001/play/a08s/index.m3u8
 #EXTINF:-1 tvg-id="Antena.1.HD.ro" tvg-chno="4" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/antena_1.png?v=2" group-title="Generale",Antena 1
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
 #EXTINF:-1 tvg-id="Kanal.D.HD.ro" tvg-chno="5" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/kanal_d.png?v=2" group-title="Generale",Kanal D
@@ -15,11 +14,9 @@ https://stream2.kanald.ro/iphone/knd2-live.m3u8
 #EXTINF:-1 tvg-id="National.TV.ro" tvg-chno="7" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/national_tv.png?v=2" group-title="Generale",National TV
 https://hls01ns.antenaplay.ro/hls/national-tv-sd/index.m3u8
 #EXTINF:-1 tvg-id="Acasa.ro" tvg-chno="8" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/acasa_tv.png?v=2" group-title="Generale",Acasa TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (HbbTV/1.2.1;)
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-pro2/live_fullhd?offsetSeconds=0
+http://91.235.165.117:8002/play/a024/index.m3u8
 #EXTINF:-1 tvg-id="Acasa.Gold.ro" tvg-chno="9" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/acasa_gold.png?v=2" group-title="Generale",Acasa Gold
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (HbbTV/1.2.1;)
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-progold/live_fullhd?offsetSeconds=0
+http://91.235.165.117:8002/play/a026/index.m3u8
 #EXTINF:-1 tvg-id="Happy.Channel.HD.ro" tvg-chno="10" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/happy_channel.png?v=2" group-title="Generale",Happy Channel
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12_5000k.m3u8
 #EXTINF:-1 tvg-id="TVR.3.ro" tvg-chno="11" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/tvr_3.png?v=2" group-title="Generale",TVR 3
@@ -31,8 +28,7 @@ https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Metropola.TV.ro" tvg-chno="14" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/metropola_tv.png?v=2" group-title="Generale",Metropola TV
 https://www.livemetropolatv.ro/MetropolaTV/Metro/playlist.m3u8
 #EXTINF:-1 tvg-id="PRO.TV.INTERNATIONAL.ro" tvg-chno="15" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/pro_tv_international.png?v=2" group-title="Generale",PRO TV International
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (HbbTV/1.2.1;)
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-international/live_fullhd?offsetSeconds=0
+http://85.14.32.26:8800/udp/239.100.10.209:5000
 #EXTINF:-1 tvg-id="Antena.International.HD.ro" tvg-chno="16" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/antena_international.png?v=2" group-title="Generale",Antena International
 https://live77cdn2.antenaplay.ro/live2_sdi06/live2_sdi06.m3u8
 #EXTINF:-1 tvg-id="TVR.International.ro" tvg-chno="17" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/tvr_international.png?v=2" group-title="Generale",TVR International
@@ -67,8 +63,9 @@ https://hls02ns.antenaplay.ro/hls/euronews-ro-sd/index.m3u8
 #EXTINF:-1 tvg-id="Prima.News.ro" tvg-chno="31" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/prima_news.png?v=2" group-title="Stiri",Prima News
 https://hls02ns.antenaplay.ro/hls/prima-news-hd/index.m3u8
 #EXTINF:-1 tvg-id="PROTVNews.ro@SD" tvg-chno="32" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/protv_news.png?v=2" group-title="Stiri",PROTV News
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (HbbTV/1.2.1;)
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-voyo-news/live_fullhd?offsetSeconds=0
+#EXTVLCOPT:http-referrer=https://www.voyo.ro
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist-live_fullhd.m3u8
 #EXTINF:-1 tvg-id="ObservatorNews.ro@SD" tvg-chno="33" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/observator_news.png?v=2" group-title="Stiri",Observator News
 https://live77cdn2.antenaplay.ro/live_ObservatorNews/live_ObservatorNews.m3u8
 #EXTINF:-1 tvg-id="Aleph.News.ro" tvg-chno="34" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/aleph_news.png?v=2" group-title="Stiri",Aleph News
@@ -111,8 +108,7 @@ https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
 #EXTINF:-1 tvg-id="TVR.Sport.HD.ro" tvg-chno="48" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/tvr_sport.png?v=2" group-title="Sport",TVR Sport
 https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Pro.Arena.ro" tvg-chno="49" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/pro_arena.png?v=2" group-title="Sport",Pro Arena
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (HbbTV/1.2.1;)
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-prox/live_fullhd?offsetSeconds=0
+http://91.235.165.117:8001/play/a082/index.m3u8
 #EXTINF:-1 tvg-id="RealitateaSportiva.ro@SD" tvg-chno="50" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/realitatea_sportiva.png?v=2" group-title="Sport",Realitatea Sportiva
 https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8
 #EXTINF:-1 tvg-id="VoyoSport1.ro@HD" tvg-chno="51" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/voyo_sport_1.png?v=2" group-title="Sport",Voyo Sport 1

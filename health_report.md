@@ -1,73 +1,34 @@
 # IPTV Playlist Health Report
 
-Last checked: **2026-12-05 04:30** (prag auto-eliminare: 3 zile consecutive)
+Last checked: **2026-12-05 08:16** (prag auto-eliminare: 3 zile consecutive)
 
 ## `romania.m3u`
-- Total verificate: **211** | OK: **150** | Eșuate: **61** | Eliminate azi: **0**
+- Total verificate: **211** | OK: **190** | Eșuate: **21** | Eliminate azi: **0**
 - **Avertismente (sub prag):**
-  - PRO TV HD (1/3): `HTTP 400`
-  - Acasa TV (1/3): `HTTP 400`
-  - Acasa Gold (1/3): `HTTP 400`
-  - PRO TV International (1/3): `HTTP 400`
-  - PROTV News (1/3): `HTTP 400`
-  - Pro Cinema (1/3): `HTTP 400`
-  - Cinemax (1/3): `HTTP -1`
-  - Cinemax 2 (1/3): `HTTP -1`
-  - Pro Arena (1/3): `HTTP 400`
-  - Digi Sport 2 (1/3): `HTTP -1`
-  - Digi Sport 3 (1/3): `HTTP -1`
-  - Digi Sport 4 (1/3): `HTTP -1`
-  - Prima Sport 5 (1/3): `HTTP -1`
-  - Jim Jam (1/3): `HTTP -1`
-  - Radio Romania Iasi (576i) [Not 24/7] (1/3): `HTTP -1`
-  - Radio Romania Oltenia-Craiova (576p) [Not 24/7] (1/3): `HTTP -1`
-  - Radio Romania Targu Mures (576p) (1/3): `HTTP -1`
-  - Sangeorz TV (576p) (1/3): `HTTP 404 on media chunk`
-  - HBO (1/3): `HTTP 502`
-  - HBO 2 (1/3): `HTTP 502`
-  - HBO 3 (1/3): `HTTP 502`
-  - AXN Black (1/3): `HTTP 502`
-  - AXN White (1/3): `HTTP 502`
-  - Warner TV (1/3): `HTTP 502`
-  - Sci-Fi Channel (1/3): `HTTP 502`
-  - DIVA Universal (1/3): `HTTP 502`
-  - Film Cafe (1/3): `HTTP 502`
-  - AMC (1/3): `HTTP 502`
-  - Epic Drama (1/3): `HTTP 502`
-  - TV 1000 (Viasat Kino) (1/3): `HTTP 502`
-  - Comedy Central (1/3): `HTTP 502`
-  - Filmbox Extra HD (1/3): `HTTP 502`
-  - Filmbox Premium (1/3): `HTTP 502`
-  - Bollywood TV (1/3): `HTTP 502`
-  - Digi Sport 1 (1/3): `HTTP 502`
-  - Discovery Channel (1/3): `HTTP 502`
-  - Investigation Discovery (1/3): `HTTP 502`
-  - Crime + Investigation (1/3): `HTTP 502`
-  - National Geographic (1/3): `HTTP 502`
-  - Nat Geo Wild (1/3): `HTTP 502`
-  - History Channel (1/3): `HTTP 502`
-  - HGTV (1/3): `HTTP 502`
-  - TLC (1/3): `HTTP 502`
-  - Travel Channel (1/3): `HTTP 502`
-  - TV Paprika (1/3): `HTTP 502`
-  - BBC Earth (1/3): `HTTP 502`
-  - Fishing & Hunting (1/3): `HTTP 502`
-  - Viasat Explore (1/3): `HTTP 502`
-  - Viasat History (1/3): `HTTP 502`
-  - Viasat Nature (1/3): `HTTP 502`
-  - Cartoon Network (1/3): `HTTP 502`
-  - Cartoonito (1/3): `HTTP 502`
-  - Disney Channel (1/3): `HTTP 502`
-  - Disney Junior (1/3): `HTTP 502`
-  - Nickelodeon Junior (1/3): `HTTP 502`
-  - Minimax (1/3): `HTTP 502`
-  - Duck TV (1/3): `HTTP 502`
-  - Boomerang (1/3): `HTTP 502`
-  - UTV (1/3): `HTTP 502`
-  - Hit Music Channel (1/3): `HTTP 502`
-  - ZU TV (1/3): `HTTP 502`
+  - Pro Cinema (2/3): `HTTP 400`
+  - Cinemax (2/3): `HTTP -1`
+  - Cinemax 2 (2/3): `HTTP -1`
+  - Digi Sport 2 (2/3): `HTTP 403 Forbidden (Master URL)`
+  - Jim Jam (2/3): `HTTP 403 Forbidden (Master URL)`
+  - Radio Romania Iasi (576i) [Not 24/7] (2/3): `HTTP -1`
+  - Radio Romania Oltenia-Craiova (576p) [Not 24/7] (2/3): `HTTP -1`
+  - Radio Romania Targu Mures (576p) (2/3): `HTTP -1`
+  - AXN Black (2/3): `HTTP 502`
+  - AMC (2/3): `HTTP 502`
+  - Comedy Central (2/3): `HTTP 502`
+  - Digi Sport 1 (2/3): `HTTP 502`
+  - Discovery Channel (2/3): `HTTP 502`
+  - BBC Earth (2/3): `HTTP 502`
+  - Fishing & Hunting (2/3): `HTTP 502`
+  - Viasat Explore (2/3): `HTTP 502`
+  - Viasat History (2/3): `HTTP 502`
+  - Viasat Nature (2/3): `HTTP 502`
+  - Cartoon Network (2/3): `HTTP 502`
+  - Duck TV (2/3): `HTTP 502`
+  - ZU TV (2/3): `HTTP 502`
 
 ## `international.m3u`
-- Total verificate: **120** | OK: **119** | Eșuate: **1** | Eliminate azi: **0**
+- Total verificate: **120** | OK: **118** | Eșuate: **2** | Eliminate azi: **0**
 - **Avertismente (sub prag):**
-  - BritBox Mysteries (1080p) (1/3): `HTTP 404`
+  - RTVE La 2 HD (1/3): `HTTP 403 Forbidden on media chunk: https://rtvelivestream.rtve.es/rtvesec/can/GL1/2_v_9_2026_12_05_07_16_00_1206.ts`
+  - BritBox Mysteries (1080p) (2/3): `HTTP 404`
