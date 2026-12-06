@@ -72,9 +72,6 @@ https://live77cdn2.antenaplay.ro/live_ObservatorNews/live_ObservatorNews.m3u8
 https://stream-aleph.m.ro/Aleph/ngrp:Alephnewsmain.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="Aleph.Business.HD.ro" tvg-chno="35" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/aleph_business.png?v=2" group-title="Stiri",Aleph Business
 https://streamw.m.ro/Aleph/ngrp:Alephbiz.stream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="Pro.Cinema.ro" tvg-chno="36" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/pro_cinema.png?v=2" group-title="Filme & Seriale",Pro Cinema
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (HbbTV/1.2.1;)
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-procinema/live_fullhd?offsetSeconds=0
 #EXTINF:-1 tvg-id="CinemaratonPlus.ro@HD" tvg-chno="37" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/cinemaraton_plus.png?v=2" group-title="Filme & Seriale",Cinemaraton Plus
 https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
 #EXTINF:-1 tvg-id="Viasat.Kino.ro" tvg-chno="38" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/viasat_kino.png?v=2" group-title="Filme & Seriale",Viasat Kino (TV 1000)
@@ -93,10 +90,6 @@ https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8
 https://nosignal1.antenaplay.ro/hls/fb-love-and-crime-sd/index.m3u8
 #EXTINF:-1 tvg-id="Bollywood.Clasic.ro" tvg-chno="43" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/bollywood_classic.png?v=2" group-title="Filme & Seriale",Bollywood Classic
 https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
-#EXTINF:-1 tvg-id="CineMAX.ro" tvg-chno="44" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/cinemax.png?v=2" group-title="Filme & Seriale",Cinemax
-http://193.33.39.108:9023/play/a01b
-#EXTINF:-1 tvg-id="Cinemax.2.HD.ro" tvg-chno="45" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/cinemax_2.png?v=2" group-title="Filme & Seriale",Cinemax 2
-http://193.33.39.108:9009/play/a024
 #EXTINF:-1 tvg-id="AXN.HD.ro" tvg-chno="46" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/axn.png?v=2" group-title="Filme & Seriale",AXN
 #EXTVLCOPT:http-referrer=https://cool-tv.net/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
@@ -116,8 +109,6 @@ http://89.45.22.101:8011/play/1/index.m3u8
 #EXTINF:-1 tvg-id="The.Fishing.&.Hunting.Channel.HD.ro" tvg-chno="52" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/fishing_hunting_hd.png?v=2" group-title="Sport",Fishing & Hunting HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/fishing_hun/index.m3u8
-#EXTINF:-1 tvg-id="Digi.Sport.2.HD.ro" tvg-chno="53" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/digi_sport_2.png?v=2" group-title="Sport",Digi Sport 2
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk2%2Fusergendx0ul1ltsDx9lgcdwqrnd-got.htm
 #EXTINF:-1 tvg-id="Digi.Sport.3.HD.ro" tvg-chno="54" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/digi_sport_3.png?v=2" group-title="Sport",Digi Sport 3
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm
 #EXTINF:-1 tvg-id="Digi.Sport.4.HD.ro" tvg-chno="55" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/digi_sport_4.png?v=2" group-title="Sport",Digi Sport 4
@@ -151,9 +142,6 @@ https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8
 http://91.235.165.117:8001/play/a05z/index.m3u8
 #EXTINF:-1 tvg-id="Nicktoons.ro" tvg-chno="69" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/nicktoons.png?v=2" group-title="Copii & Animatie",Nicktoons
 http://91.235.165.117:8001/play/a061/index.m3u8
-#EXTINF:-1 tvg-id="Jimjam.ro" tvg-chno="70" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/jim_jam.png?v=2" group-title="Copii & Animatie",Jim Jam
-#EXTVLCOPT:http-referrer=https://canale-tv.net/
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fsaruman1.tharen001.cfd%2Fjimy%2Fusergenq3n0lz7kr-got.htm
 #EXTINF:-1 tvg-id="Magic.TV.ro" tvg-chno="71" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/magic_tv.png?v=2" group-title="Muzica",Magic TV
 https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
 #EXTINF:-1 tvg-id="Rock.TV.ro" tvg-chno="72" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/rock_tv.png?v=2" group-title="Muzica",Rock TV
@@ -281,12 +269,6 @@ https://live.ro24tv.ro/hls/stream.m3u8
 https://vs2140.vcdn.biz/0ca68e9e27bff1ff8d23519b5d9acbfe_megogo/live/hls/b/700_2490_4000/u_sid/0/o/190218421/rsid/0ad6062a-da94-4998-9598-08eece834674/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.66*asn/u_srvc/109126/u_did/web_00eb8979dc50e08f4572830b5a96f2db28ddd9581263144fcb95c26c90424491/type.live/chunklist-sid9102974610344929476-b2490000.m3u8
 #EXTINF:-1 tvg-id="QubTV.ro@SD" tvg-chno="133" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/qub_tv.png?v=2" group-title="Alte Canale Românești",Qub TV
 https://live.djemba.ro/memfs/474f9942-f72b-4130-817a-435cd54b2c36.m3u8
-#EXTINF:-1 tvg-id="RadioRomaniaIasi.ro@SD" tvg-chno="134" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/radio_romania_iasi_576i_not_24_7.png?v=2" group-title="Alte Canale Românești",Radio Romania Iasi (576i) [Not 24/7]
-https://stream3.srr.ro/live/radio-iasi/chunklist_w1565024915.m3u8
-#EXTINF:-1 tvg-id="RadioRomaniaOlteniaCraiova.ro@SD" tvg-chno="135" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/radio_romania_oltenia_craiova_576p_not_24_7.png?v=2" group-title="Alte Canale Românești",Radio Romania Oltenia-Craiova (576p) [Not 24/7]
-https://stream3.srr.ro/live/Radio-Oltenia/chunklist_w1200239883.m3u8
-#EXTINF:-1 tvg-id="RadioRomaniaTarguMures.ro@SD" tvg-chno="136" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/radio_romania_targu_mures_576p.png?v=2" group-title="Alte Canale Românești",Radio Romania Targu Mures (576p)
-https://stream3.srr.ro/live/radio-muresr/chunklist_w1731505049.m3u8
 #EXTINF:-1 tvg-id="RealitateaStar.ro@SD" tvg-chno="137" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/realitatea_star_576i.png?v=2" group-title="Alte Canale Românești",Realitatea Star (576i)
 https://stream.realitatea.net/realitatea/star_md/ts:playlist.m3u8
 #EXTINF:-1 tvg-id="ROTVValencia.es@SD" tvg-chno="138" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/rotv_valencia_720p.png?v=2" group-title="Alte Canale Românești",ROTV Valencia (720p)
@@ -357,8 +339,6 @@ http://192.168.0.5:8888/live/hbo1.m3u8
 http://192.168.0.5:8888/live/hbo2.m3u8
 #EXTINF:-1 tvg-id="HBO.3.HD.ro" tvg-chno="175" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/hbo_3.png?v=2" group-title="Filme & Seriale",HBO 3
 http://192.168.0.5:8888/live/hbo3.m3u8
-#EXTINF:-1 tvg-id="AXN.Black.ro" tvg-chno="176" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/axn_black.png?v=2" group-title="Filme & Seriale",AXN Black
-http://192.168.0.5:8888/live/axn_black.m3u8
 #EXTINF:-1 tvg-id="AXN.White.ro" tvg-chno="177" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/axn_white.png?v=2" group-title="Filme & Seriale",AXN White
 http://192.168.0.5:8888/live/axn_white.m3u8
 #EXTINF:-1 tvg-id="Warner.TV.ro" tvg-chno="178" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/warner_tv.png?v=2" group-title="Filme & Seriale",Warner TV
@@ -369,24 +349,16 @@ http://192.168.0.5:8888/live/scifi.m3u8
 http://192.168.0.5:8888/live/diva.m3u8
 #EXTINF:-1 tvg-id="FILM.CAFE.HD.ro" tvg-chno="181" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/film_cafe.png?v=2" group-title="Filme & Seriale",Film Cafe
 http://192.168.0.5:8888/live/film_cafe.m3u8
-#EXTINF:-1 tvg-id="AMC.HD.ro" tvg-chno="182" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/amc.png?v=2" group-title="Filme & Seriale",AMC
-http://192.168.0.5:8888/live/amc.m3u8
 #EXTINF:-1 tvg-id="Epic.Drama.ro" tvg-chno="183" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/epic_drama.png?v=2" group-title="Filme & Seriale",Epic Drama
 http://192.168.0.5:8888/live/epic_drama.m3u8
 #EXTINF:-1 tvg-id="Viasat.Kino.ro" tvg-chno="184" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/viasat_kino.png?v=2" group-title="Filme & Seriale",TV 1000 (Viasat Kino)
 http://192.168.0.5:8888/live/viasat_kino.m3u8
-#EXTINF:-1 tvg-id="Comedy.Central.HD.ro" tvg-chno="185" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/comedy_central.png?v=2" group-title="Filme & Seriale",Comedy Central
-http://192.168.0.5:8888/live/comedy_central.m3u8
 #EXTINF:-1 tvg-id="FilmBox.Extra.HD.ro" tvg-chno="186" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/filmbox_extra.png?v=2" group-title="Filme & Seriale",Filmbox Extra HD
 http://192.168.0.5:8888/live/filmbox_extra.m3u8
 #EXTINF:-1 tvg-id="Filmbox.Premium.ro" tvg-chno="187" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/filmbox_premium.png?v=2" group-title="Filme & Seriale",Filmbox Premium
 http://192.168.0.5:8888/live/filmbox_premium.m3u8
 #EXTINF:-1 tvg-id="BollywoodTV.ro" tvg-chno="188" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/bollywood_tv.png?v=2" group-title="Filme & Seriale",Bollywood TV
 http://192.168.0.5:8888/live/bollywood_tv.m3u8
-#EXTINF:-1 tvg-id="Digi.Sport.1.HD.ro" tvg-chno="189" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/digi_sport_1.png?v=2" group-title="Sport",Digi Sport 1
-http://192.168.0.5:8888/live/digi_sport1.m3u8
-#EXTINF:-1 tvg-id="Discovery.Channel.ro" tvg-chno="190" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/discovery_channel.png?v=2" group-title="Documentare",Discovery Channel
-http://192.168.0.5:8888/live/discovery.m3u8
 #EXTINF:-1 tvg-id="ID.Investigation.Discovery.HD.ro" tvg-chno="191" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/investigation_discovery.png?v=2" group-title="Documentare",Investigation Discovery
 http://192.168.0.5:8888/live/id_investigation.m3u8
 #EXTINF:-1 tvg-id="Crime.+.Investigation.ro" tvg-chno="192" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/crime_investigation.png?v=2" group-title="Documentare",Crime + Investigation
@@ -405,18 +377,6 @@ http://192.168.0.5:8888/live/tlc.m3u8
 http://192.168.0.5:8888/live/travel.m3u8
 #EXTINF:-1 tvg-id="TV.Paprika.ro" tvg-chno="199" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/tv_paprika.png?v=2" group-title="Documentare",TV Paprika
 http://192.168.0.5:8888/live/tv_paprika.m3u8
-#EXTINF:-1 tvg-id="BBC.Earth.HD.ro" tvg-chno="200" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/bbc_earth.png?v=2" group-title="Documentare",BBC Earth
-http://192.168.0.5:8888/live/bbc_earth.m3u8
-#EXTINF:-1 tvg-id="The.Fishing.&.Hunting.Channel.HD.ro" tvg-chno="201" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/fishing_hunting.png?v=2" group-title="Documentare",Fishing & Hunting
-http://192.168.0.5:8888/live/fishing_hunting.m3u8
-#EXTINF:-1 tvg-id="Viasat.Explore.ro" tvg-chno="202" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/viasat_explore.png?v=2" group-title="Documentare",Viasat Explore
-http://192.168.0.5:8888/live/viasat_explore.m3u8
-#EXTINF:-1 tvg-id="Viasat.History.HD.ro" tvg-chno="203" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/viasat_history.png?v=2" group-title="Documentare",Viasat History
-http://192.168.0.5:8888/live/viasat_history.m3u8
-#EXTINF:-1 tvg-id="Viasat.Nature.ro" tvg-chno="204" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/viasat_nature.png?v=2" group-title="Documentare",Viasat Nature
-http://192.168.0.5:8888/live/viasat_nature.m3u8
-#EXTINF:-1 tvg-id="Cartoon.Network.ro" tvg-chno="205" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/cartoon_network.png?v=2" group-title="Copii & Animatie",Cartoon Network
-http://192.168.0.5:8888/live/cartoon_network.m3u8
 #EXTINF:-1 tvg-id="Cartoonito.ro" tvg-chno="206" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/cartoonito.png?v=2" group-title="Copii & Animatie",Cartoonito
 http://192.168.0.5:8888/live/cartoonito.m3u8
 #EXTINF:-1 tvg-id="Disney.Channel.ro" tvg-chno="207" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/disney_channel.png?v=2" group-title="Copii & Animatie",Disney Channel
@@ -427,13 +387,9 @@ http://192.168.0.5:8888/live/disney_junior.m3u8
 http://192.168.0.5:8888/live/nick_jr.m3u8
 #EXTINF:-1 tvg-id="Minimax.ro" tvg-chno="210" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/minimax.png?v=2" group-title="Copii & Animatie",Minimax
 http://192.168.0.5:8888/live/minimax.m3u8
-#EXTINF:-1 tvg-id="Duck.TV.HD.ro" tvg-chno="211" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/duck_tv.png?v=2" group-title="Copii & Animatie",Duck TV
-http://192.168.0.5:8888/live/duck_tv.m3u8
 #EXTINF:-1 tvg-id="Cartoonito.ro" tvg-chno="212" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/boomerang.png?v=2" group-title="Copii & Animatie",Boomerang
 http://192.168.0.5:8888/live/boomerang.m3u8
 #EXTINF:-1 tvg-id="UTV.ro" tvg-chno="213" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/utv.png?v=2" group-title="Muzica",UTV
 http://192.168.0.5:8888/live/utv.m3u8
 #EXTINF:-1 tvg-id="H!T.Music.Channel.ro" tvg-chno="214" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/hit_music_channel.png?v=2" group-title="Muzica",Hit Music Channel
 http://192.168.0.5:8888/live/hit_music.m3u8
-#EXTINF:-1 tvg-id="ZU.TV.ro" tvg-chno="215" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/zu_tv.png?v=2" group-title="Muzica",ZU TV
-http://192.168.0.5:8888/live/zu_tv.m3u8

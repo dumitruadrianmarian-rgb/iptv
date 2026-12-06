@@ -40,30 +40,6 @@
       "last_error": "HTTP 400",
       "last_checked": "2026-12-05 04:30"
     },
-    "romania.m3u::http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-procinema/live_fullhd?offsetSeconds=0": {
-      "name": "Pro Cinema",
-      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-procinema/live_fullhd?offsetSeconds=0",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 400",
-      "last_checked": "2026-12-05 08:16"
-    },
-    "romania.m3u::http://193.33.39.108:9023/play/a01b": {
-      "name": "Cinemax",
-      "url": "http://193.33.39.108:9023/play/a01b",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-05 08:16"
-    },
-    "romania.m3u::http://193.33.39.108:9009/play/a024": {
-      "name": "Cinemax 2",
-      "url": "http://193.33.39.108:9009/play/a024",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-05 08:16"
-    },
     "romania.m3u::http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-prox/live_fullhd?offsetSeconds=0": {
       "name": "Pro Arena",
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-prox/live_fullhd?offsetSeconds=0",
@@ -72,165 +48,29 @@
       "last_error": "HTTP 400",
       "last_checked": "2026-12-05 04:30"
     },
-    "romania.m3u::https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk2%2Fusergendx0ul1ltsDx9lgcdwqrnd-got.htm": {
-      "name": "Digi Sport 2",
-      "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk2%2Fusergendx0ul1ltsDx9lgcdwqrnd-got.htm",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 403 Forbidden (Master URL)",
-      "last_checked": "2026-12-05 08:16"
-    },
-    "romania.m3u::https://rundle.tv/proxy5.php?src=https%3A%2F%2Fsaruman1.tharen001.cfd%2Fjimy%2Fusergenq3n0lz7kr-got.htm": {
-      "name": "Jim Jam",
-      "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fsaruman1.tharen001.cfd%2Fjimy%2Fusergenq3n0lz7kr-got.htm",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 403 Forbidden (Master URL)",
-      "last_checked": "2026-12-05 08:16"
-    },
-    "romania.m3u::https://stream3.srr.ro/live/radio-iasi/chunklist_w1565024915.m3u8": {
-      "name": "Radio Romania Iasi (576i) [Not 24/7]",
-      "url": "https://stream3.srr.ro/live/radio-iasi/chunklist_w1565024915.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-05 08:16"
-    },
-    "romania.m3u::https://stream3.srr.ro/live/Radio-Oltenia/chunklist_w1200239883.m3u8": {
-      "name": "Radio Romania Oltenia-Craiova (576p) [Not 24/7]",
-      "url": "https://stream3.srr.ro/live/Radio-Oltenia/chunklist_w1200239883.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-05 08:16"
-    },
-    "romania.m3u::https://stream3.srr.ro/live/radio-muresr/chunklist_w1731505049.m3u8": {
-      "name": "Radio Romania Targu Mures (576p)",
-      "url": "https://stream3.srr.ro/live/radio-muresr/chunklist_w1731505049.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-05 08:16"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/axn_black.m3u8": {
-      "name": "AXN Black",
-      "url": "http://192.168.0.5:8888/live/axn_black.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 502",
-      "last_checked": "2026-12-05 08:16"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/amc.m3u8": {
-      "name": "AMC",
-      "url": "http://192.168.0.5:8888/live/amc.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 502",
-      "last_checked": "2026-12-05 08:16"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/comedy_central.m3u8": {
-      "name": "Comedy Central",
-      "url": "http://192.168.0.5:8888/live/comedy_central.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 502",
-      "last_checked": "2026-12-05 08:16"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/digi_sport1.m3u8": {
-      "name": "Digi Sport 1",
-      "url": "http://192.168.0.5:8888/live/digi_sport1.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 502",
-      "last_checked": "2026-12-05 08:16"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/discovery.m3u8": {
-      "name": "Discovery Channel",
-      "url": "http://192.168.0.5:8888/live/discovery.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 502",
-      "last_checked": "2026-12-05 08:16"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/bbc_earth.m3u8": {
-      "name": "BBC Earth",
-      "url": "http://192.168.0.5:8888/live/bbc_earth.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 502",
-      "last_checked": "2026-12-05 08:16"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/fishing_hunting.m3u8": {
-      "name": "Fishing & Hunting",
-      "url": "http://192.168.0.5:8888/live/fishing_hunting.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 502",
-      "last_checked": "2026-12-05 08:16"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/viasat_explore.m3u8": {
-      "name": "Viasat Explore",
-      "url": "http://192.168.0.5:8888/live/viasat_explore.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 502",
-      "last_checked": "2026-12-05 08:16"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/viasat_history.m3u8": {
-      "name": "Viasat History",
-      "url": "http://192.168.0.5:8888/live/viasat_history.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 502",
-      "last_checked": "2026-12-05 08:16"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/viasat_nature.m3u8": {
-      "name": "Viasat Nature",
-      "url": "http://192.168.0.5:8888/live/viasat_nature.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 502",
-      "last_checked": "2026-12-05 08:16"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/cartoon_network.m3u8": {
-      "name": "Cartoon Network",
-      "url": "http://192.168.0.5:8888/live/cartoon_network.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 502",
-      "last_checked": "2026-12-05 08:16"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/duck_tv.m3u8": {
-      "name": "Duck TV",
-      "url": "http://192.168.0.5:8888/live/duck_tv.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 502",
-      "last_checked": "2026-12-05 08:16"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/zu_tv.m3u8": {
-      "name": "ZU TV",
-      "url": "http://192.168.0.5:8888/live/zu_tv.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 502",
-      "last_checked": "2026-12-05 08:16"
-    },
-    "international.m3u::https://aegis-cloudfront-1.tubi.video/c95700f8-e51c-4a36-ad46-56f70fc9f1d9/playlist.m3u8": {
-      "name": "BritBox Mysteries (1080p)",
-      "url": "https://aegis-cloudfront-1.tubi.video/c95700f8-e51c-4a36-ad46-56f70fc9f1d9/playlist.m3u8",
-      "playlist": "international.m3u",
-      "count": 2,
-      "last_error": "HTTP 404",
-      "last_checked": "2026-12-05 08:16"
-    },
     "international.m3u::https://ztnr.rtve.es/ztnr/5468585.m3u8": {
       "name": "RTVE La 2 HD",
       "url": "https://ztnr.rtve.es/ztnr/5468585.m3u8",
       "playlist": "international.m3u",
+      "count": 2,
+      "last_error": "HTTP 403 Forbidden on media chunk: https://rtvelivestream.rtve.es/rtvesec/can/GL1/2_v_9_2026_12_06_03_30_00_15774.ts",
+      "last_checked": "2026-12-06 04:30"
+    },
+    "romania.m3u::http://85.14.32.26:8800/udp/239.100.10.209:5000": {
+      "name": "PRO TV International",
+      "url": "http://85.14.32.26:8800/udp/239.100.10.209:5000",
+      "playlist": "romania.m3u",
       "count": 1,
-      "last_error": "HTTP 403 Forbidden on media chunk: https://rtvelivestream.rtve.es/rtvesec/can/GL1/2_v_9_2026_12_05_07_16_00_1206.ts",
-      "last_checked": "2026-12-05 08:16"
+      "last_error": "HTTP -1",
+      "last_checked": "2026-12-06 04:30"
+    },
+    "romania.m3u::https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8": {
+      "name": "A7TV HD",
+      "url": "https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8",
+      "playlist": "romania.m3u",
+      "count": 1,
+      "last_error": "HTTP -1",
+      "last_checked": "2026-12-06 04:30"
     }
   }
 }
