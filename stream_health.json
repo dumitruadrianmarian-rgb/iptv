@@ -48,21 +48,21 @@
       "last_error": "HTTP 400",
       "last_checked": "2026-12-05 04:30"
     },
-    "international.m3u::https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8": {
-      "name": "RTVE La 1 HD",
-      "url": "https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8",
-      "playlist": "international.m3u",
-      "count": 2,
-      "last_error": "HTTP 403 Forbidden on media chunk: https://rtvelivestream.rtve.es/rtvesec/la1/GL1/2_v_3_2026_12_08_01_29_46_14336.ts",
-      "last_checked": "2026-12-08 04:30"
-    },
     "international.m3u::https://ztnr.rtve.es/ztnr/5468585.m3u8": {
       "name": "RTVE La 2 HD",
       "url": "https://ztnr.rtve.es/ztnr/5468585.m3u8",
       "playlist": "international.m3u",
+      "count": 2,
+      "last_error": "HTTP 403 Forbidden on media chunk: https://rtvelivestream.rtve.es/rtvesec/can/GL1/2_v_9_2026_12_09_03_29_49_15772.ts",
+      "last_checked": "2026-12-09 04:30"
+    },
+    "romania.m3u::https://stream2.kanald.ro/iphone/knd2-live.m3u8": {
+      "name": "Kanal D2",
+      "url": "https://stream2.kanald.ro/iphone/knd2-live.m3u8",
+      "playlist": "romania.m3u",
       "count": 1,
-      "last_error": "HTTP 403 Forbidden on media chunk: https://rtvelivestream.rtve.es/rtvesec/can/GL1/2_v_9_2026_12_08_03_29_58_15773.ts",
-      "last_checked": "2026-12-08 04:30"
+      "last_error": "HTTP 404",
+      "last_checked": "2026-12-09 04:30"
     }
   }
 }
