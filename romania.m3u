@@ -4,7 +4,7 @@ https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVR.2.HD.ro" tvg-chno="2" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/tvr_2.png?v=2" group-title="Generale",TVR 2
 https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PRO.TV.HD.ro" tvg-chno="3" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/pro_tv_hd.png?v=2" group-title="Generale",PRO TV HD
-http://91.235.165.117:8001/play/a08s/index.m3u8
+http://192.168.0.5:8888/auto/protv.m3u8
 #EXTINF:-1 tvg-id="Antena.1.HD.ro" tvg-chno="4" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/antena_1.png?v=2" group-title="Generale",Antena 1
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
 #EXTINF:-1 tvg-id="Kanal.D.HD.ro" tvg-chno="5" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/kanal_d.png?v=2" group-title="Generale",Kanal D
