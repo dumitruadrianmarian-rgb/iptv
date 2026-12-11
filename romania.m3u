@@ -9,8 +9,6 @@ http://192.168.0.5:8888/auto/protv.m3u8
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
 #EXTINF:-1 tvg-id="Kanal.D.HD.ro" tvg-chno="5" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/kanal_d.png?v=2" group-title="Generale",Kanal D
 https://stream1.kanald.ro/iphone/knd-live.m3u8
-#EXTINF:-1 tvg-id="Kanal.D2.ro" tvg-chno="6" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/kanal_d2.png?v=2" group-title="Generale",Kanal D2
-https://stream2.kanald.ro/iphone/knd2-live.m3u8
 #EXTINF:-1 tvg-id="National.TV.ro" tvg-chno="7" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/national_tv.png?v=2" group-title="Generale",National TV
 https://hls01ns.antenaplay.ro/hls/national-tv-sd/index.m3u8
 #EXTINF:-1 tvg-id="Acasa.ro" tvg-chno="8" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/acasa_tv.png?v=2" group-title="Generale",Acasa TV
