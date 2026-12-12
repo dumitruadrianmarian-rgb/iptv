@@ -56,77 +56,21 @@
       "last_error": "HTTP -1",
       "last_checked": "2026-12-10 04:30"
     },
-    "romania.m3u::http://89.45.22.101:8011/play/1/index.m3u8": {
-      "name": "Voyo Sport 1",
-      "url": "http://89.45.22.101:8011/play/1/index.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-11 04:30"
-    },
-    "romania.m3u::https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm": {
-      "name": "Digi Sport 3",
-      "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 403 Forbidden (Master URL)",
-      "last_checked": "2026-12-11 04:30"
-    },
-    "romania.m3u::https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk4%2Fusergendk9g3ks42t3n-got.htm": {
-      "name": "Digi Sport 4",
-      "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk4%2Fusergendk9g3ks42t3n-got.htm",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 403 Forbidden (Master URL)",
-      "last_checked": "2026-12-11 04:30"
-    },
-    "romania.m3u::https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk5%2Fusergen0grnd8l2y6gw-got.htm": {
-      "name": "Prima Sport 5",
-      "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk5%2Fusergen0grnd8l2y6gw-got.htm",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 403 Forbidden (Master URL)",
-      "last_checked": "2026-12-11 04:30"
-    },
-    "romania.m3u::http://89.44.231.73:7000/eurosport": {
-      "name": "Eurosport 1",
-      "url": "http://89.44.231.73:7000/eurosport",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-11 04:30"
-    },
-    "romania.m3u::http://89.44.231.73:7000/eurosport2": {
-      "name": "Eurosport 2",
-      "url": "http://89.44.231.73:7000/eurosport2",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-11 04:30"
-    },
     "romania.m3u::https://stream1.kanald.ro/iphone/knd-live.m3u8": {
       "name": "Kanal D",
       "url": "https://stream1.kanald.ro/iphone/knd-live.m3u8",
       "playlist": "romania.m3u",
+      "count": 2,
+      "last_error": "HTTP 404",
+      "last_checked": "2026-12-12 04:30"
+    },
+    "romania.m3u::https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1": {
+      "name": "Sangeorz TV (576p)",
+      "url": "https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1",
+      "playlist": "romania.m3u",
       "count": 1,
       "last_error": "HTTP 404",
-      "last_checked": "2026-12-11 04:30"
-    },
-    "romania.m3u::http://novapress.ro:2022/live/nova/playlist.m3u8": {
-      "name": "Nova TV Brasov (576p) [Not 24/7]",
-      "url": "http://novapress.ro:2022/live/nova/playlist.m3u8",
-      "playlist": "romania.m3u",
-      "count": 1,
-      "last_error": "HTTP 403 Forbidden (Master URL)",
-      "last_checked": "2026-12-11 04:30"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/filmbox_premium.m3u8": {
-      "name": "Filmbox Premium",
-      "url": "http://192.168.0.5:8888/live/filmbox_premium.m3u8",
-      "playlist": "romania.m3u",
-      "count": 1,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-11 04:30"
+      "last_checked": "2026-12-12 04:30"
     }
   }
 }
