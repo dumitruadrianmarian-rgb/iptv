@@ -55,7 +55,7 @@ for c in codes:
         chans = get(BASE + c + ".json")
     except Exception:
         continue
-    group = NAMES.get(c.upper(), c.upper())
+    group = NAMES.get({"UK": "GB"}.get(c.upper(), c.upper()), c.upper())
     for ch in chans:
         streams = (ch.get("sources") or {}).get("streams") or []
         if not streams or ch.get("isGeoBlocked"):
