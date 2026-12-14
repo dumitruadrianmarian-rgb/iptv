@@ -257,8 +257,6 @@ https://stream.realitatea.net/realitatea/star_md/ts:playlist.m3u8
 https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8
 #EXTINF:-1 tvg-id="RTNChicago.us@SD" tvg-chno="139" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/rtn_chicago_480p.png?v=2" group-title="Alte Canale Românești",RTN Chicago (480p)
 https://651c69fa2ff4e.streamlock.net/3707/live1/chunklist.m3u8
-#EXTINF:-1 tvg-id="SangeorzTV.ro@SD" tvg-chno="140" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/sangeorz_tv_576p.png?v=2" group-title="Alte Canale Românești",Sangeorz TV (576p)
-https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1
 #EXTINF:-1 tvg-id="SmartRadio.ro@SD" tvg-chno="141" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/smart_radio_576p.png?v=2" group-title="Alte Canale Românești",Smart Radio (576p)
 https://streamw.m.ro/Regie/radio.stream/chunklist.m3u8
 #EXTINF:-1 tvg-id="SuperTV.ro@SD" tvg-chno="142" tvg-logo="https://raw.githubusercontent.com/dumitruadrianmarian-rgb/iptv/main/logos/super_tv_romania_576p.png?v=2" group-title="Alte Canale Românești",Super TV (Romania) (576p)
