@@ -56,157 +56,37 @@
       "last_error": "HTTP -1",
       "last_checked": "2026-12-10 04:30"
     },
-    "romania.m3u::http://192.168.0.5:8888/live/filmbox_extra.m3u8": {
-      "name": "Filmbox Extra HD",
-      "url": "http://192.168.0.5:8888/live/filmbox_extra.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-14 04:30"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/hgtv.m3u8": {
-      "name": "HGTV",
-      "url": "http://192.168.0.5:8888/live/hgtv.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 502",
-      "last_checked": "2026-12-14 04:30"
-    },
     "romania.m3u::https://informatia.streamnet.ro/mobile_tv/informatiatv.m3u8": {
       "name": "Informatia TV",
       "url": "https://informatia.streamnet.ro/mobile_tv/informatiatv.m3u8",
       "playlist": "romania.m3u",
-      "count": 1,
+      "count": 2,
       "last_error": "HTTP -1",
-      "last_checked": "2026-12-14 04:30"
+      "last_checked": "2026-12-15 04:30"
     },
     "romania.m3u::http://streamer1.streamhost.org:1935/salive/GMIlcbgM/playlist.m3u8": {
       "name": "Light Channel (Romania) (480p) [Not 24/7]",
       "url": "http://streamer1.streamhost.org:1935/salive/GMIlcbgM/playlist.m3u8",
       "playlist": "romania.m3u",
-      "count": 1,
+      "count": 2,
       "last_error": "HTTP 404",
-      "last_checked": "2026-12-14 04:30"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/warner_tv.m3u8": {
-      "name": "Warner TV",
-      "url": "http://192.168.0.5:8888/live/warner_tv.m3u8",
-      "playlist": "romania.m3u",
-      "count": 1,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-14 04:30"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/viasat_kino.m3u8": {
-      "name": "TV 1000 (Viasat Kino)",
-      "url": "http://192.168.0.5:8888/live/viasat_kino.m3u8",
-      "playlist": "romania.m3u",
-      "count": 1,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-14 04:30"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/filmbox_premium.m3u8": {
-      "name": "Filmbox Premium",
-      "url": "http://192.168.0.5:8888/live/filmbox_premium.m3u8",
-      "playlist": "romania.m3u",
-      "count": 1,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-14 04:30"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/bollywood_tv.m3u8": {
-      "name": "Bollywood TV",
-      "url": "http://192.168.0.5:8888/live/bollywood_tv.m3u8",
-      "playlist": "romania.m3u",
-      "count": 1,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-14 04:30"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/id_investigation.m3u8": {
-      "name": "Investigation Discovery",
-      "url": "http://192.168.0.5:8888/live/id_investigation.m3u8",
-      "playlist": "romania.m3u",
-      "count": 1,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-14 04:30"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/crime_investigation.m3u8": {
-      "name": "Crime + Investigation",
-      "url": "http://192.168.0.5:8888/live/crime_investigation.m3u8",
-      "playlist": "romania.m3u",
-      "count": 1,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-14 04:30"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/natgeo.m3u8": {
-      "name": "National Geographic",
-      "url": "http://192.168.0.5:8888/live/natgeo.m3u8",
-      "playlist": "romania.m3u",
-      "count": 1,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-14 04:30"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/travel.m3u8": {
-      "name": "Travel Channel",
-      "url": "http://192.168.0.5:8888/live/travel.m3u8",
-      "playlist": "romania.m3u",
-      "count": 1,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-14 04:30"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/tv_paprika.m3u8": {
-      "name": "TV Paprika",
-      "url": "http://192.168.0.5:8888/live/tv_paprika.m3u8",
-      "playlist": "romania.m3u",
-      "count": 1,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-14 04:30"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/disney_channel.m3u8": {
-      "name": "Disney Channel",
-      "url": "http://192.168.0.5:8888/live/disney_channel.m3u8",
-      "playlist": "romania.m3u",
-      "count": 1,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-14 04:30"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/nick_jr.m3u8": {
-      "name": "Nickelodeon Junior",
-      "url": "http://192.168.0.5:8888/live/nick_jr.m3u8",
-      "playlist": "romania.m3u",
-      "count": 1,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-14 04:30"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/minimax.m3u8": {
-      "name": "Minimax",
-      "url": "http://192.168.0.5:8888/live/minimax.m3u8",
-      "playlist": "romania.m3u",
-      "count": 1,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-14 04:30"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/boomerang.m3u8": {
-      "name": "Boomerang",
-      "url": "http://192.168.0.5:8888/live/boomerang.m3u8",
-      "playlist": "romania.m3u",
-      "count": 1,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-14 04:30"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/utv.m3u8": {
-      "name": "UTV",
-      "url": "http://192.168.0.5:8888/live/utv.m3u8",
-      "playlist": "romania.m3u",
-      "count": 1,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-14 04:30"
+      "last_checked": "2026-12-15 04:30"
     },
     "international.m3u::https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8": {
       "name": "RTVE La 1 HD",
       "url": "https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8",
       "playlist": "international.m3u",
+      "count": 2,
+      "last_error": "HTTP 403 Forbidden on media chunk: https://rtvelivestream.rtve.es/rtvesec/la1/GL1/2_v_3_2026_12_15_01_29_41_14335.ts",
+      "last_checked": "2026-12-15 04:30"
+    },
+    "romania.m3u::http://novapress.ro:2022/live/nova/playlist.m3u8": {
+      "name": "Nova TV Brasov (576p) [Not 24/7]",
+      "url": "http://novapress.ro:2022/live/nova/playlist.m3u8",
+      "playlist": "romania.m3u",
       "count": 1,
-      "last_error": "HTTP 403 Forbidden on media chunk: https://rtvelivestream.rtve.es/rtvesec/la1/GL1/2_v_3_2026_12_14_01_30_36_14346.ts",
-      "last_checked": "2026-12-14 04:30"
+      "last_error": "HTTP 403 Forbidden (Master URL)",
+      "last_checked": "2026-12-15 04:30"
     }
   }
 }
