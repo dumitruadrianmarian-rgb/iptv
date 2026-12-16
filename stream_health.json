@@ -56,37 +56,21 @@
       "last_error": "HTTP -1",
       "last_checked": "2026-12-10 04:30"
     },
-    "romania.m3u::https://informatia.streamnet.ro/mobile_tv/informatiatv.m3u8": {
-      "name": "Informatia TV",
-      "url": "https://informatia.streamnet.ro/mobile_tv/informatiatv.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-15 04:30"
-    },
-    "romania.m3u::http://streamer1.streamhost.org:1935/salive/GMIlcbgM/playlist.m3u8": {
-      "name": "Light Channel (Romania) (480p) [Not 24/7]",
-      "url": "http://streamer1.streamhost.org:1935/salive/GMIlcbgM/playlist.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 404",
-      "last_checked": "2026-12-15 04:30"
-    },
-    "international.m3u::https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8": {
-      "name": "RTVE La 1 HD",
-      "url": "https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8",
-      "playlist": "international.m3u",
-      "count": 2,
-      "last_error": "HTTP 403 Forbidden on media chunk: https://rtvelivestream.rtve.es/rtvesec/la1/GL1/2_v_3_2026_12_15_01_29_41_14335.ts",
-      "last_checked": "2026-12-15 04:30"
-    },
     "romania.m3u::http://novapress.ro:2022/live/nova/playlist.m3u8": {
       "name": "Nova TV Brasov (576p) [Not 24/7]",
       "url": "http://novapress.ro:2022/live/nova/playlist.m3u8",
       "playlist": "romania.m3u",
-      "count": 1,
+      "count": 2,
       "last_error": "HTTP 403 Forbidden (Master URL)",
-      "last_checked": "2026-12-15 04:30"
+      "last_checked": "2026-12-16 04:30"
+    },
+    "international.m3u::https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8": {
+      "name": "NASA TV Public HD",
+      "url": "https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8",
+      "playlist": "international.m3u",
+      "count": 1,
+      "last_error": "HTTP 404",
+      "last_checked": "2026-12-16 04:30"
     }
   }
 }
