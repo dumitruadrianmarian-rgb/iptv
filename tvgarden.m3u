@@ -1055,7 +1055,7 @@ https://2-fss-1.streamhoster.com/pl_122/amlst:206018-2645902/playlist.m3u8
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=US2000012KX&channel_id=newid_351&tp=samsung_tvplus
 #EXTINF:-1 tvg-id="c16YArQC6136sP" tvg-logo="" group-title="Statele Unite ale Americii",Genie K Movie
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=US200001137&channel_id=newid_350&tp=samsung_tvplus
-#EXTINF:-1 tvg-id="XsFGEIyhE12NKh" tvg-logo="" group-title="Statele Unite ale Americii",GET.
+#EXTINF:-1 tvg-id="XsFGEIyhE12NKh" tvg-logo="https://i.imgur.com/uGhxrYU.png" group-title="Statele Unite ale Americii",GET.
 https://d2txch11vtz7ov.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="9eVtjqkBHb6wI7" tvg-logo="" group-title="Statele Unite ale Americii",Ghost Stories
 https://d3qindbjv75wld.cloudfront.net/v1/ae_networks_unxplainedzonehauntings_1/samsungheadend_us/latest/main/hls/playlist.m3u8
@@ -1989,7 +1989,7 @@ https://cdnbarinas.tvzamora.com/tlc/index.m3u8
 https://fuel-streaming-prod01.fuelmedia.io/v1/sem/cb165faa-41c9-42ad-83ee-ad5ca9fb927c.m3u8
 #EXTINF:-1 tvg-id="i90qFzReMayHuO" tvg-logo="" group-title="Statele Unite ale Americii",TLN Media San Francisco
 https://fuel-streaming-prod01.fuelmedia.io/v1/sem/b29d27bb-88af-42d1-937a-5bdf76b71c17.m3u8
-#EXTINF:-1 tvg-id="pahHoWEZrDRLer" tvg-logo="" group-title="Statele Unite ale Americii",TNA Wrestling
+#EXTINF:-1 tvg-id="pahHoWEZrDRLer" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5d4f68c3-82af-45e7-b2c4-39aff69f3ce0/TNAWrestling_Plex_LogoforDarkBG_1500x1000_-_Alex_TushinghamRDX.png" group-title="Statele Unite ale Americii",TNA Wrestling
 https://dpltey7dr5q2g.cloudfront.net/TNA_Wrestling.m3u8
 #EXTINF:-1 tvg-id="ZpiSHvhMnh82gz" tvg-logo="" group-title="Statele Unite ale Americii",TNT Latin America Pacific
 https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
@@ -4775,7 +4775,7 @@ https://live.ntdtv.com/mllive860/playlist.m3u8
 https://live.ntdtv.com/cwlive220/playlist.m3u8
 #EXTINF:-1 tvg-id="ZPKmsmU04xl2Q3" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bd/CJON-TV.PNG" group-title="Canada",NTV+
 https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/chunklist.m3u8
-#EXTINF:-1 tvg-id="EU0vQUFqUH2wCU" tvg-logo="https://i.imgur.com/xKXs6ER.png" group-title="Canada",Ontario Parliamentary Network
+#EXTINF:-1 tvg-id="EU0vQUFqUH2wCU" tvg-logo="https://i.imgur.com/n24MrsX.png" group-title="Canada",Ontario Parliamentary Network
 https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
 #EXTINF:-1 tvg-id="CID3rJMl0Ytixb" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prime_Asia_HD.png" group-title="Canada",Prime Asia TV
 https://stream.ottlive.co.in/primeasia/index.m3u8
@@ -10727,7 +10727,7 @@ https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8
 https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="zFITTEqkpGb0ja" tvg-logo="https://i.imgur.com/RFhxfOx.png" group-title="Slovacia",ducktv PLUS
 https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8
-#EXTINF:-1 tvg-id="Cpn6uRs6WJZHOr" tvg-logo="https://i.imgur.com/RIvDiED.png" group-title="Slovacia",HAHA TV
+#EXTINF:-1 tvg-id="Cpn6uRs6WJZHOr" tvg-logo="https://web02.antik.sk/assets/img/channels/b4297a00f6ff2fcb10b7274078550272.svg" group-title="Slovacia",HAHA TV
 https://dash3.antik.sk/live/test_haha_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NuK9jsc16AOLPv" tvg-logo="https://i.imgur.com/jO8kAY2.png" group-title="Slovacia",LifeTv
 https://lifetv.mpks.sk/s.m3u8
