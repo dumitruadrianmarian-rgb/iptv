@@ -56,29 +56,13 @@
       "last_error": "HTTP -1",
       "last_checked": "2026-12-10 04:30"
     },
-    "romania.m3u::http://91.235.165.117:8001/play/a061/index.m3u8": {
-      "name": "Nicktoons",
-      "url": "http://91.235.165.117:8001/play/a061/index.m3u8",
-      "playlist": "romania.m3u",
-      "count": 2,
-      "last_error": "HTTP 404",
-      "last_checked": "2026-12-21 04:30"
-    },
-    "romania.m3u::http://89.137.197.15:8080/testing/pl5/playlist/ram/playlist.m3u8": {
-      "name": "TeleM Botosani (540p) [Not 24/7]",
-      "url": "http://89.137.197.15:8080/testing/pl5/playlist/ram/playlist.m3u8",
-      "playlist": "romania.m3u",
-      "count": 1,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-21 04:30"
-    },
     "international.m3u::https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8": {
       "name": "RTVE La 1 HD",
       "url": "https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8",
       "playlist": "international.m3u",
-      "count": 1,
-      "last_error": "HTTP 403 Forbidden on media chunk: https://rtvelivestream.rtve.es/rtvesec/la1/GL1/2_v_3_2026_12_21_01_29_46_14336.ts",
-      "last_checked": "2026-12-21 04:30"
+      "count": 2,
+      "last_error": "HTTP 403 Forbidden on media chunk: https://rtvelivestream.rtve.es/rtvesec/la1/GL1/2_v_3_2026_12_22_01_29_41_14335.ts",
+      "last_checked": "2026-12-22 04:30"
     }
   }
 }

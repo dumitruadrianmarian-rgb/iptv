@@ -1,14 +1,11 @@
 # IPTV Playlist Health Report
 
-Last checked: **2026-12-21 04:30** (prag auto-eliminare: 3 zile consecutive)
+Last checked: **2026-12-22 04:30** (prag auto-eliminare: 3 zile consecutive)
 
 ## `romania.m3u`
-- Total verificate: **178** | OK: **176** | Eșuate: **2** | Eliminate azi: **0**
-- **Avertismente (sub prag):**
-  - Nicktoons (2/3): `HTTP 404`
-  - TeleM Botosani (540p) [Not 24/7] (1/3): `HTTP -1`
+- Total verificate: **178** | OK: **178** | Eșuate: **0** | Eliminate azi: **0**
 
 ## `international.m3u`
 - Total verificate: **117** | OK: **116** | Eșuate: **1** | Eliminate azi: **0**
 - **Avertismente (sub prag):**
-  - RTVE La 1 HD (1/3): `HTTP 403 Forbidden on media chunk: https://rtvelivestream.rtve.es/rtvesec/la1/GL1/2_v_3_2026_12_21_01_29_46_14336.ts`
+  - RTVE La 1 HD (2/3): `HTTP 403 Forbidden on media chunk: https://rtvelivestream.rtve.es/rtvesec/la1/GL1/2_v_3_2026_12_22_01_29_41_14335.ts`
