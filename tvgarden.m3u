@@ -1069,7 +1069,7 @@ https://edge-f.swagit.com/live/glendaleaz/live-1-a-1/playlist.m3u8
 https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/playlist.m3u8
 #EXTINF:-1 tvg-id="M9ZizPzrBmpHYv" tvg-logo="https://i.imgur.com/2u33Ayy.jpeg" group-title="Statele Unite ale Americii",GlobalWorldTV
 https://media.streambrothers.com:1936/8052/8052/playlist.m3u8
-#EXTINF:-1 tvg-id="iVtfQksWyo6zdY" tvg-logo="" group-title="Statele Unite ale Americii",GOD TV
+#EXTINF:-1 tvg-id="iVtfQksWyo6zdY" tvg-logo="https://i.imgur.com/oxdM3gm.png" group-title="Statele Unite ale Americii",GOD TV
 https://ott.god.tv/live/us/master.m3u8
 #EXTINF:-1 tvg-id="p0OC62pOCObU8Y" tvg-logo="" group-title="Statele Unite ale Americii",God's Learning Channel KPCB-DT
 https://2-fss-1.streamhoster.com/pl_122/200562-1176456-1/playlist.m3u8
@@ -8611,9 +8611,9 @@ https://stream.intchoson.com/kctv/index.m3u8
 https://vod2.abn.co.kr/IPHONE/abn.m3u8
 #EXTINF:-1 tvg-id="Tbc3pRPpRtjmFA" tvg-logo="https://i.imgur.com/dtfiG9k.png" group-title="Coreea de Sud",Arirang Radio
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="HeXayd4ifeh0ao" tvg-logo="https://i.imgur.com/kk2MdNC.png" group-title="Coreea de Sud",Arirang TV
+#EXTINF:-1 tvg-id="HeXayd4ifeh0ao" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="Coreea de Sud",Arirang TV
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="MLoSafen2Et7rW" tvg-logo="https://i.imgur.com/Jdy3WNm.png" group-title="Coreea de Sud",Arirang UN
+#EXTINF:-1 tvg-id="MLoSafen2Et7rW" tvg-logo="" group-title="Coreea de Sud",Arirang UN
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="dCaOunns8imgD4" tvg-logo="https://i.imgur.com/01UmXRe.png" group-title="Coreea de Sud",BBS TV
 https://bbstv.clouducs.com/bbstv-live/livestream/playlist.m3u8
@@ -11397,7 +11397,7 @@ https://lo3.gemporia.com/abrgemporiaukgfx/smil:livestream.smil/playlist.m3u8
 https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8
 #EXTINF:-1 tvg-id="zwddtNggcoJeiE" tvg-logo="https://i.imgur.com/oxdM3gm.png" group-title="Regatul Unit",GOD TV
 https://cdn.pishow.tv/ott/live/1391/master.m3u8
-#EXTINF:-1 tvg-id="SujmGQGFwzlzC0" tvg-logo="https://i.imgur.com/hW4g2oe.png" group-title="Regatul Unit",GOD TV Asia
+#EXTINF:-1 tvg-id="SujmGQGFwzlzC0" tvg-logo="" group-title="Regatul Unit",GOD TV Asia
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8
 #EXTINF:-1 tvg-id="aZ7OPQQXDiuZF3" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3709.png" group-title="Regatul Unit",GREAT! movies
 https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8
