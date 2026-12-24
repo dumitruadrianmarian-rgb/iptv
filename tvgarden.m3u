@@ -1987,6 +1987,8 @@ https://blacknewschannel-vizio.amagi.tv/playlist.m3u8
 https://d11iia85bv1ffj.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="e8SjIMJB0nV0Im" tvg-logo="" group-title="Statele Unite ale Americii",This Old House Makers
 https://d1v8bveimipl8w.cloudfront.net/This_Old_House_Makers.m3u8
+#EXTINF:-1 tvg-id="BTeDWeKiaGSnnq" tvg-logo="" group-title="Statele Unite ale Americii",Throng Discover
+https://tv.tensorust.com/live/master.m3u8
 #EXTINF:-1 tvg-id="vsipvP55Drqkn2" tvg-logo="https://i.imgur.com/bjcpeVH.png" group-title="Statele Unite ale Americii",Timeless TV
 https://timelesstv1.b-cdn.net/hls/TimelessTV.m3u8
 #EXTINF:-1 tvg-id="fahcTwI5XQy8zE" tvg-logo="https://i.imgur.com/hMqGs94.png" group-title="Statele Unite ale Americii",Tin TV
@@ -2681,7 +2683,7 @@ https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
 https://elephant.t62a.com/hls/8103/index.m3u8
 #EXTINF:-1 tvg-id="Ztcv27i6GrEiFD" tvg-logo="https://i.imgur.com/4kYF4bK.png" group-title="Germania",Lausitzwelle
 https://h056.video-stream-hosting.de/easycast11-live/_definst_/mp4:livestreamhd2/playlist.m3u8?ref=
-#EXTINF:-1 tvg-id="HWTSet3C8bbwKJ" tvg-logo="" group-title="Germania",LooLoo Kids TV
+#EXTINF:-1 tvg-id="HWTSet3C8bbwKJ" tvg-logo="https://tv.loolookids.com/assets/identity/logo.png" group-title="Germania",LooLoo Kids TV
 https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkdefast-rakutende/playlist.m3u8
 #EXTINF:-1 tvg-id="xYgLb0tc6pAHED" tvg-logo="https://i.imgur.com/SLrjImc.png" group-title="Germania",More Than Sports TV
 https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
@@ -4759,6 +4761,8 @@ https://5790d294af2dc.streamlock.net/8124/8124/chunklist.m3u8
 https://cdn12.henico.net:8443/live/ssct/index.m3u8
 #EXTINF:-1 tvg-id="Fap14DtXmRg1DV" tvg-logo="https://i.ibb.co/dtzjKfT/Sohail-TV.png" group-title="Canada",Sohail TV
 https://iptv.sohailtv.com/sohail/playlist/index.m3u8
+#EXTINF:-1 tvg-id="25ZNUn4YbArAJM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Canada",Stingray Alternative
+https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="7Cp1Y1X0LUUt6R" tvg-logo="" group-title="Canada",Stingray Christian Hits
 https://lotus.stingray.com/manifest/ose-144ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="qpF7m9G3h7D2Qo" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlXPCl4ze9lr2DnadYazKxuyyEEWmgO1O1Q&s" group-title="Canada",Stingray Cityscapes
@@ -4833,8 +4837,6 @@ https://lotus.stingray.com/manifest/ose-218ads-montreal/samsungtvplus/master.m3u
 https://lotus.stingray.com/manifest/ose-176ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="s9cbqCrX4IcCvh" tvg-logo="https://i.imgur.com/duwc8E8.png" group-title="Canada",Stingray Remember the 80s
 https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/68cc5f97-cf6c-4ff7-9125-f56f272dbcb6/1.m3u8
-#EXTINF:-1 tvg-id="25ZNUn4YbArAJM" tvg-logo="https://i.imgur.com/mt8ulVX.png" group-title="Canada",Stingray Rock Alternative
-https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="bUJfCS9FEheI15" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Canada",Stingray Romance Latino
 https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="aMQGaf9VQTtBOz" tvg-logo="https://i.imgur.com/h1DsOzH.png" group-title="Canada",Stingray Smooth Jazz
@@ -5047,6 +5049,8 @@ https://live-evg10.tv360.bitel.com.pe/bitel/epatv/playlist.m3u8
 https://v4.tustreaming.cl/limachemovil/index.m3u8
 #EXTINF:-1 tvg-id="I6a98iIaTQcuCx" tvg-logo="https://i.imgur.com/eICyrPP.png" group-title="Chile",Estacion TV
 https://unlimited1-cl-isp.dps.live/supersonikatv/supersonikatv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="gW53Fkph7irXJE" tvg-logo="https://i.imgur.com/3w9hrzT.png" group-title="Chile",Exprezion TV
+https://stream2.blserver.cl/hls/expreziontv3/index.m3u8
 #EXTINF:-1 tvg-id="Bq0h0aqPot6QxX" tvg-logo="https://i.imgur.com/1UokOyN.png" group-title="Chile",FM Plus TV
 https://v2.tustreaming.cl/fmplus/index.m3u8
 #EXTINF:-1 tvg-id="TjL3TFhpzdjFiR" tvg-logo="https://i.imgur.com/BJpop5n.png" group-title="Chile",Fortaleza TV
@@ -8569,6 +8573,8 @@ https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8
 https://livecdn.live247stream.com/mc/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="P0cvkh2dctEa0m" tvg-logo="https://i.imgur.com/m0Qdisc.png" group-title="Kenya",PPP TV
 https://video.pppfan.com/hls/master.m3u8
+#EXTINF:-1 tvg-id="LTAROcweceFtKZ" tvg-logo="" group-title="Kenya",Secret Of Future TV
+https://vofsounds.com/tv/live.m3u8
 #EXTINF:-1 tvg-id="xv7XuF3Jqnre1p" tvg-logo="https://i.imgur.com/LtiPOYG.jpg" group-title="Kenya",YOUNIB Media TV
 https://goliveafrica.media:9998/live/6257fbe7383d6/index.m3u8
 #EXTINF:-1 tvg-id="9v7vzS3xsxjDYS" tvg-logo="https://i.imgur.com/9wJe71I.png" group-title="Cambodgia",Apsara TV11
@@ -8799,10 +8805,14 @@ https://svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8
 https://vids1.intacs.com/caribbeanhot7tv/ch7-1.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="aLEAERSg4guN5c" tvg-logo="https://i.ibb.co/JW1n9Fs/Screenshot-20230804-135924.jpg" group-title="Sfânta Lucia",DBS TV
 https://stream.dbstvstlucia.com/hls/dbstv_main.m3u8
+#EXTINF:-1 tvg-id="i1YBv1IdqjF0o2" tvg-logo="" group-title="Sri Lanka",Fahada TV Tamil
+https://fahada-tv.aktharcrash.workers.dev/fahada-tv.m3u8
 #EXTINF:-1 tvg-id="aPS8EfkYXWdlK5" tvg-logo="https://i.imgur.com/J8NA1i9.jpeg" group-title="Sri Lanka",Jaya TV
 https://live.jayatv.lk/hls/stream.m3u8
 #EXTINF:-1 tvg-id="0SpTszSqlrEPzD" tvg-logo="https://i.imgur.com/RX6IwK8.png" group-title="Sri Lanka",Shakthi TV
 https://mumbai-edge.smartplaytv.in/ShakthiTV/index.m3u8
+#EXTINF:-1 tvg-id="PSAehGmylEaBLU" tvg-logo="" group-title="Sri Lanka",Star Muslim TV
+https://fahada-tv.aktharcrash.workers.dev/star-muslim-tv.m3u8
 #EXTINF:-1 tvg-id="YEo5pMJhqTVYEQ" tvg-logo="https://talenttv.lk/logo-footer.png" group-title="Sri Lanka",Talent TV
 https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8
 #EXTINF:-1 tvg-id="OxKKq3S3gJT9m8" tvg-logo="https://i.imgur.com/YEKEaB4.png" group-title="Sri Lanka",Verbum TV
@@ -11449,7 +11459,7 @@ https://amg00276-amg00276c21-samsung-gb-5270.playouts.now.amagi.tv/playlist.m3u8
 https://amg26277-amg26277c11-samsung-gb-11286.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="oXkN6iKPl3YLFJ" tvg-logo="" group-title="Regatul Unit",Location Location Location
 https://d30q6vjmdwhh1y.cloudfront.net/LocationLocationLocation_GB.m3u8
-#EXTINF:-1 tvg-id="LsXVq90CJYwfpm" tvg-logo="" group-title="Regatul Unit",LooLoo Kids
+#EXTINF:-1 tvg-id="LsXVq90CJYwfpm" tvg-logo="https://tv.loolookids.com/assets/identity/logo.png" group-title="Regatul Unit",LooLoo Kids
 https://amg02757-amg02757c5-samsung-gb-5765.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkenfast-samsunggb/playlist.m3u8
 #EXTINF:-1 tvg-id="TBxSPvQ6n0EnHc" tvg-logo="https://i.imgur.com/JgHbDmF.png" group-title="Regatul Unit",LoveWorld UK
 https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:lwukweb.smil/playlist.m3u8

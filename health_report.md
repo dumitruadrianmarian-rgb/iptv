@@ -1,16 +1,11 @@
 # IPTV Playlist Health Report
 
-Last checked: **2026-12-23 04:30** (prag auto-eliminare: 3 zile consecutive)
+Last checked: **2026-12-24 04:30** (prag auto-eliminare: 3 zile consecutive)
 
 ## `romania.m3u`
-- Total verificate: **178** | OK: **174** | Eșuate: **4** | Eliminate azi: **0**
-- **Avertismente (sub prag):**
-  - AntenaSport (1/3): `HTTP 404`
-  - Radio ZU TV (1/3): `HTTP 404`
-  - Crime + Investigation (1/3): `HTTP 502`
-  - National Geographic (1/3): `HTTP 502`
+- Total verificate: **178** | OK: **178** | Eșuate: **0** | Eliminate azi: **0**
 
 ## `international.m3u`
 - Total verificate: **117** | OK: **116** | Eșuate: **1** | Eliminate azi: **0**
 - **Avertismente (sub prag):**
-  - DELUXE MUSIC HD (1/3): `HTTP 404`
+  - RTVE La 1 HD (1/3): `HTTP 403 Forbidden on media chunk: https://rtvelivestream.rtve.es/rtvesec/la1/GL1/2_v_3_2026_12_24_01_29_46_14336.ts`
