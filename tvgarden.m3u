@@ -8573,7 +8573,7 @@ https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8
 https://livecdn.live247stream.com/mc/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="P0cvkh2dctEa0m" tvg-logo="https://i.imgur.com/m0Qdisc.png" group-title="Kenya",PPP TV
 https://video.pppfan.com/hls/master.m3u8
-#EXTINF:-1 tvg-id="LTAROcweceFtKZ" tvg-logo="" group-title="Kenya",Secret Of Future TV
+#EXTINF:-1 tvg-id="LTAROcweceFtKZ" tvg-logo="https://vofsounds.com/logo.png" group-title="Kenya",Secret Of Future TV
 https://vofsounds.com/tv/live.m3u8
 #EXTINF:-1 tvg-id="xv7XuF3Jqnre1p" tvg-logo="https://i.imgur.com/LtiPOYG.jpg" group-title="Kenya",YOUNIB Media TV
 https://goliveafrica.media:9998/live/6257fbe7383d6/index.m3u8
@@ -8615,7 +8615,7 @@ https://media.slactech.com:1936/ZIZDirect/ZIZDirect/playlist.m3u8
 https://stream.intchoson.com/kctv/index.m3u8
 #EXTINF:-1 tvg-id="D8DiLY4WZDbVsD" tvg-logo="https://www.abn.co.kr/resources/images/logo.png" group-title="Coreea de Sud",ABN
 https://vod2.abn.co.kr/IPHONE/abn.m3u8
-#EXTINF:-1 tvg-id="Tbc3pRPpRtjmFA" tvg-logo="https://i.imgur.com/dtfiG9k.png" group-title="Coreea de Sud",Arirang Radio
+#EXTINF:-1 tvg-id="Tbc3pRPpRtjmFA" tvg-logo="https://i.imgur.com/5lPfpmV.png" group-title="Coreea de Sud",Arirang Radio
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="HeXayd4ifeh0ao" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="Coreea de Sud",Arirang TV
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
