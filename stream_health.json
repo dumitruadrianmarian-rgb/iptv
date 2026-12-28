@@ -56,37 +56,29 @@
       "last_error": "HTTP -1",
       "last_checked": "2026-12-10 04:30"
     },
-    "romania.m3u::https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8": {
-      "name": "Magic TV",
-      "url": "https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8",
+    "romania.m3u::https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8": {
+      "name": "Comedy Play (576i)",
+      "url": "https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8",
       "playlist": "romania.m3u",
       "count": 1,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-27 04:30"
+      "last_error": "HTTP 404",
+      "last_checked": "2026-12-28 04:30"
     },
-    "romania.m3u::https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8": {
-      "name": "Rock TV",
-      "url": "https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8",
+    "romania.m3u::https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8": {
+      "name": "AntenaSport",
+      "url": "https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8",
       "playlist": "romania.m3u",
       "count": 1,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-27 04:30"
+      "last_error": "HTTP 404",
+      "last_checked": "2026-12-28 04:30"
     },
-    "romania.m3u::https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8": {
-      "name": "Kiss TV",
-      "url": "https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8",
-      "playlist": "romania.m3u",
+    "international.m3u::https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8": {
+      "name": "RTVE La 1 HD",
+      "url": "https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8",
+      "playlist": "international.m3u",
       "count": 1,
-      "last_error": "HTTP -1",
-      "last_checked": "2026-12-27 04:30"
-    },
-    "romania.m3u::http://192.168.0.5:8888/live/filmbox_premium.m3u8": {
-      "name": "Filmbox Premium",
-      "url": "http://192.168.0.5:8888/live/filmbox_premium.m3u8",
-      "playlist": "romania.m3u",
-      "count": 1,
-      "last_error": "HTTP 502",
-      "last_checked": "2026-12-27 04:30"
+      "last_error": "HTTP 403 Forbidden on media chunk: https://rtvelivestream.rtve.es/rtvesec/la1/GL1/2_v_3_2026_12_28_01_29_41_14335.ts",
+      "last_checked": "2026-12-28 04:30"
     }
   }
 }
